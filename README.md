@@ -52,7 +52,7 @@ This is version 0.1.0, the first release. Nobody outside the project has tried i
 | ------- | ------------------------------------------------------------------------------------ | ------------------------- |
 | Windows | `Billwright_0.1.0_x64-setup.exe`                                                     | Windows 10 or 11, 64-bit  |
 | Linux   | `Billwright_0.1.0_amd64.AppImage`, `.deb` or `.rpm`                                  | x86-64 with WebKitGTK 4.1 |
-| macOS   | `Billwright_0.1.0_aarch64.dmg` (Apple silicon) or `Billwright_0.1.0_x64.dmg` (Intel) | macOS 13.3 or newer       |
+| macOS | `Billwright_0.1.0_aarch64.dmg` | Apple silicon only, macOS 13.3 or newer |
 
 Linux and macOS files were built and started by a machine only, and are left out of a release when their build fails.
 
