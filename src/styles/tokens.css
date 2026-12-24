@@ -1,0 +1,99 @@
+/*
+ * SPDX-License-Identifier: AGPL-3.0-only
+ * Copyright (C) 2026 Waseem Anjum
+ */
+
+@import "tailwindcss";
+@import "@fontsource/libertinus-sans/latin-400.css";
+@import "@fontsource/libertinus-sans/latin-ext-400.css";
+@import "@fontsource/libertinus-sans/latin-400-italic.css";
+@import "@fontsource/libertinus-sans/latin-700.css";
+@import "@fontsource/libertinus-sans/latin-ext-700.css";
+@import "@fontsource/libertinus-serif/latin-400.css";
+@import "@fontsource/libertinus-serif/latin-ext-400.css";
+@import "@fontsource/libertinus-serif/latin-400-italic.css";
+@import "@fontsource/libertinus-serif/latin-ext-400-italic.css";
+@import "@fontsource/libertinus-serif/latin-600.css";
+@import "@fontsource/libertinus-serif/latin-ext-600.css";
+@import "@fontsource/libertinus-serif-display/latin-400.css";
+@import "@fontsource/libertinus-serif-display/latin-ext-400.css";
+
+@theme inline {
+  --color-*: initial;
+  --color-desk: var(--desk);
+  --color-ledger: var(--ledger);
+  --color-sheet: var(--sheet);
+  --color-hover: var(--hover);
+  --color-chosen: var(--chosen);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-rule: var(--rule);
+  --color-edge: var(--edge);
+  --color-ox: var(--ox);
+  --color-seal: var(--seal);
+  --color-seal-hover: var(--seal-hover);
+  --color-on-seal: var(--on-seal);
+  --color-moss: var(--moss);
+  --color-ochre: var(--ochre);
+  --color-transparent: transparent;
+  --font-sans: "Libertinus Sans", "Segoe UI", sans-serif;
+  --font-serif: "Libertinus Serif", Georgia, serif;
+  --font-display: "Libertinus Serif Display", Georgia, serif;
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 13px;
+  --text-sm--line-height: 18px;
+  --text-base: 14px;
+  --text-base--line-height: 20px;
+  --text-lg: 16px;
+  --text-lg--line-height: 22px;
+  --text-xl: 20px;
+  --text-xl--line-height: 26px;
+  --text-2xl: 27px;
+  --text-2xl--line-height: 34px;
+  --radius-sm: 2px;
+  --radius-md: 3px;
+}
+
+:root {
+  color-scheme: light;
+  --desk: #e6decb;
+  --ledger: #f4eee0;
+  --sheet: #fffdf7;
+  --hover: #ebe3d1;
+  --chosen: #e9dbce;
+  --ink: #241e1a;
+  --muted: #62574c;
+  --rule: #d6cab3;
+  --edge: #a3957e;
+  --ox: #6b1e28;
+  --seal: #6b1e28;
+  --seal-hover: #7f2732;
+  --on-seal: #fff8ec;
+  --moss: #3b5730;
+  --ochre: #75500f;
+  --lift: 0 1px 2px rgb(60 40 20 / 0.12), 0 8px 24px rgb(60 40 20 / 0.14);
+  --paper-lift: 0 1px 1px rgb(60 40 20 / 0.14), 0 3px 14px rgb(60 40 20 / 0.12);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --desk: #16120e;
+  --ledger: #1f1a15;
+  --sheet: #2a241d;
+  --hover: #2b251e;
+  --chosen: #3c2726;
+  --ink: #f0e7d8;
+  --muted: #b8aa96;
+  --rule: #3f362c;
+  --edge: #7d6f5d;
+  --ox: #e09a9b;
+  --seal: #8e2f3b;
+  --seal-hover: #a13a47;
+  --on-seal: #fff4ea;
+  --moss: #a9c493;
+  --ochre: #e0b96e;
+  --lift: 0 1px 2px rgb(0 0 0 / 0.5), 0 10px 28px rgb(0 0 0 / 0.5);
+  --paper-lift: 0 1px 2px rgb(0 0 0 / 0.5), 0 4px 18px rgb(0 0 0 / 0.4);
+}

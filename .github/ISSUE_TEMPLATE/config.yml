@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/fabwaseem/billwright/security/advisories/new
+    about: Please report it privately.
+  - name: Questions and answers
+    url: https://github.com/fabwaseem/billwright/blob/main/docs/FAQ.md
+    about: Many questions are answered here.

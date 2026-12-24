@@ -1,0 +1,37 @@
+name: Something does not work
+description: A mistake, a crash or a wrong number
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Do not attach real invoices, statements or receipts.** Use invented names and numbers, also in pictures."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be repeated?
+      description: If possible, with the sample books.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Settings > Appearance and about
+    validations: { required: true }
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Windows 11, Windows 10, Linux, macOS on Apple silicon, macOS on Intel]
+    validations: { required: true }
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Privacy
+      options:
+        - label: This report contains no real names, numbers or documents.
+          required: true

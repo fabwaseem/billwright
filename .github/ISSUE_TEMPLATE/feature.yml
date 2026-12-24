@@ -1,0 +1,19 @@
+name: Idea
+description: Something Billwright should do or do better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to get done?
+      description: Describe the work, not only the solution.
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+  - type: textarea
+    id: source
+    attributes:
+      label: Law or official form
+      description: For tax rules, please add a link.

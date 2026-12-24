@@ -1,0 +1,31 @@
+# Built
+node_modules/
+dist/
+release/
+src-tauri/target/
+src-tauri/gen/
+
+# Test data and results
+.fixtures/
+test-results/
+playwright-report/
+
+# Never publish
+.internal/
+.keys/
+*.key
+*.pem
+*.p12
+*.pfx
+.env*
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# Only for this computer: one build job at a time
+.cargo/

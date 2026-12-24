@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Billwright",
+        "width": 1320,
+        "height": 860,
+        "minWidth": 980,
+        "minHeight": 640,
+        "decorations": true,
+        "visible": false,
+        "backgroundColor": "#EFE8D9"
+      }
+    ]
+  },
+  "bundle": {
+    "targets": [
+      "appimage",
+      "deb",
+      "rpm"
+    ]
+  }
+}
